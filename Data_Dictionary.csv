@@ -1,0 +1,57 @@
+table,field,csv_inferred_type,unit_hint,example,null_count
+production,record_id,int64,,1,0
+production,year,int64,,2010,0
+production,harvest_quarter,int64,,1,0
+production,country,object,,India,0
+production,state,object,,Andhra Pradesh,0
+production,district,object,,Anantapur,0
+production,variety,object,,Grand Naine,0
+production,harvested_area_ha,float64,hectares,1424.18,0
+production,production_tonnes,float64,tonnes,54372.52,0
+production,yield_t_per_ha,float64,t/ha,38.1781,0
+production,rainfall_mm,float64,mm,465.4,0
+production,irrigation_pct,float64,percentage points,45.5,0
+production,temperature_c,float64,Celsius,28.0,0
+production,loss_pct,float64,percentage points,9.85,0
+production,marketable_tonnes,float64,tonnes,49016.83,0
+production,price_inr_kg,float64,INR/kg,14.29,0
+production,cost_inr_ha,float64,INR/ha,100249.09,0
+production,total_cost_inr,float64,INR,142772749.0,0
+production,revenue_inr,float64,INR,700450500.7,0
+production,profit_inr,float64,INR,557677751.7,0
+production,data_status,object,,Synthetic,0
+production,is_outlier,bool,,True,0
+production,loss_tonnes,float64,tonnes,5355.69,0
+production,marketable_pct,float64,percentage points,90.15,0
+production,productivity_tonnes_ha,float64,t/ha,38.18,0
+production,profit_margin_pct,float64,percentage points,79.62,0
+production,profit_per_hectare,float64,INR/ha,391578.14,0
+production,cost_per_tonne,float64,INR/tonne,2625.83,0
+production,return_on_cost_pct,float64,percentage points,390.61,0
+production,revenue_crore,float64,crore INR,70.04505007,0
+production,profit_crore,float64,crore INR,55.76777517000001,0
+production,cost_crore,float64,crore INR,14.2772749,0
+production,profitability_status,object,,Profitable,0
+production,geography_key,object,,India|Andhra Pradesh|Anantapur,0
+production,location_key,object,,"Anantapur, Andhra Pradesh, India",0
+production,quarter_number,int64,,1,0
+production,period_key,int64,,20101,0
+production,quarter_start_date,object,,2010-01-01,0
+exports,year,int64,,2010,0
+exports,harvest_quarter,int64,,1,0
+exports,origin,object,,India,0
+exports,destination,object,,UAE,0
+exports,export_tonnes,float64,tonnes,388.8,0
+exports,export_price_inr_kg,float64,INR/kg,48.33,0
+exports,export_value_inr,float64,INR,18790704.0,0
+exports,data_status,object,,Synthetic,0
+exports,period_key,int64,,20101,0
+geography,geography_key,object,,India|Andhra Pradesh|Anantapur,0
+geography,country,object,,India,0
+geography,state,object,,Andhra Pradesh,0
+geography,district,object,,Anantapur,0
+period,period_key,int64,,20101,0
+period,year,int64,,2010,0
+period,harvest_quarter,int64,,1,0
+period,quarter_number,int64,,1,0
+period,quarter_start_date,object,,2010-01-01,0
