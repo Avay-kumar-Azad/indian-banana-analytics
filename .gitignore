@@ -1,0 +1,30 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Excel temporary files
+~$*.xlsx
+
+# Power BI temporary files
+*.pbix.tmp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
